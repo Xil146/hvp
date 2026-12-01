@@ -25,9 +25,9 @@
       },
       "xunit.runner.visualstudio": {
         "type": "Direct",
-        "requested": "[3.0.2, )",
-        "resolved": "3.0.2",
-        "contentHash": "oXbusR6iPq0xlqoikjdLvzh+wQDkMv9If58myz9MEzldS4nIcp442Btgs2sWbYWV+caEluMe2pQCZ0hUZgPiow=="
+        "requested": "[4.0.1, )",
+        "resolved": "4.0.1",
+        "contentHash": "8CoAaZkniVekR1ycJyxn+hOz+6ZQCDPcoIsIs6ujd4WyFcBMlxGNU15Qb8Uxd4iO4UmOuETb0M6vzBbwX/mfLA=="
       },
       "Microsoft.CodeCoverage": {
         "type": "Transitive",
@@ -96,10 +96,10 @@
       "HVP-win-x64": {
         "type": "Project",
         "dependencies": {
-          "Hvp.Core": "[1.0.0, )",
-          "Hvp.Persistence": "[1.0.0, )",
-          "Hvp.Platform.Windows": "[1.0.0, )",
-          "Hvp.Playback": "[1.0.0, )"
+          "Hvp.Core": "[0.1.0-preview.1, )",
+          "Hvp.Persistence": "[0.1.0-preview.1, )",
+          "Hvp.Platform.Windows": "[0.1.0-preview.1, )",
+          "Hvp.Playback": "[0.1.0-preview.1, )"
         }
       },
       "hvp.core": {
@@ -108,19 +108,19 @@
       "hvp.persistence": {
         "type": "Project",
         "dependencies": {
-          "Hvp.Core": "[1.0.0, )"
+          "Hvp.Core": "[0.1.0-preview.1, )"
         }
       },
       "hvp.platform.windows": {
         "type": "Project",
         "dependencies": {
-          "Hvp.Core": "[1.0.0, )"
+          "Hvp.Core": "[0.1.0-preview.1, )"
         }
       },
       "hvp.playback": {
         "type": "Project",
         "dependencies": {
-          "Hvp.Core": "[1.0.0, )"
+          "Hvp.Core": "[0.1.0-preview.1, )"
         }
       }
     }
